@@ -1,0 +1,23 @@
+MergeSafe Project Structure Overview
+
+- app/core/config.py: Global configuration settings and environment variable management for the application.
+- app/core/__init__.py: (Empty)
+- app/core/logger.py: Configures and initializes the structured logging system for the project.
+- app/__init__.py: (Empty)
+- app/utils/__init__.py: (Empty)
+- app/utils/validation.py: Utility functions for extracting and validating JSON data from LLM responses.
+- app/schemas/__init__.py: (Empty)
+- app/schemas/review.py: Defines Pydantic data models for code review comments and feedback.
+- app/api/__init__.py: (Empty)
+- app/api/routes/health.py: Provides a health check endpoint to monitor the API's status.
+- app/api/routes/__init__.py: (Empty)
+- app/main.py: Main FastAPI application factory and router registration.
+- app/services/review_orchestrator.py: Coordinates the end-to-end code review workflow across different services.
+- app/services/__init__.py: (Empty)
+- app/services/llm.py: Handles communication and prompting logic with Large Language Models.
+- app/services/diff.py: Contains logic for parsing, cleaning, and analyzing git unified diffs.
+- requirements.txt: Lists the third-party dependencies required to run the application.
+- pyproject.toml: Project metadata and build system configuration.
+- README.md: Master documentation file explaining the project's purpose and setup.
+- scripts/test_diff_review.py: Integration test script to verify the diff parsing and review logic.
+- main.py: Simple entry point or bootstrap script for the project.
